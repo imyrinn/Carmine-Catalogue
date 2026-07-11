@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/X13/Documents/contph%20pricelist.html#tnc -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carmine — Graphic Design &amp; Illustration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./Carmine — Graphic Design &amp; Illustration_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f276af;
+    --card:#fffcf9;
+    --ink:#241a1d;
+    --ink-soft:#5c4650;
+    --s1:#f6cf5b;
+    --s2:#7bd6b0;
+    --s3:#5fc9c9;
+    --s4:#f2a0c4;
+    --s5:#c6a8ec;
+    --s6:#f2916f;
+    --accent:#8b3a42;
+    --accent-soft:#f2ded9;
+    --sage:#4b6455;
+    --sage-soft:#e2e8dd;
+    --gold:#b8862e;
+    --line:#e3b9cb;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(circle at 8% 12%, rgba(255,255,255,.35) 0 6px, transparent 7px),
+      radial-gradient(circle at 32% 68%, rgba(255,255,255,.3) 0 5px, transparent 6px),
+      radial-gradient(circle at 62% 20%, rgba(255,255,255,.3) 0 7px, transparent 8px),
+      radial-gradient(circle at 85% 55%, rgba(255,255,255,.28) 0 5px, transparent 6px),
+      radial-gradient(circle at 48% 90%, rgba(255,255,255,.3) 0 6px, transparent 7px),
+      radial-gradient(circle at 15% 80%, rgba(255,255,255,.25) 0 4px, transparent 5px),
+      radial-gradient(circle at 92% 8%, rgba(255,255,255,.3) 0 4px, transparent 5px),
+      var(--bg);
+    background-size: 220px 220px;
+    color:#ffffff;
+    font-family:'Work Sans',sans-serif;
+    line-height:1.5;
+  }
+  /* text sitting on filled light "boxes" is always dark */
+  .card,.receipt,.note,.tnc-box,.order-box,.admin-panel,.stamp{color:var(--ink);}
+  .card .desc,.card .noimg{color:var(--ink-soft);}
+  .note .who{color:var(--accent);}
+  .field label{color:var(--ink-soft);}
+  @keyframes floaty{ 0%,100%{transform:translateY(0) rotate(-3deg);} 50%{transform:translateY(-10px) rotate(3deg);} }
+  @keyframes wiggle{ 0%,100%{transform:rotate(0deg) scale(1);} 25%{transform:rotate(-4deg) scale(1.04);} 75%{transform:rotate(4deg) scale(1.04);} }
+  .deco{position:absolute;pointer-events:none;user-select:none;font-size:26px;animation:floaty 5s ease-in-out infinite;opacity:.85;filter:drop-shadow(0 2px 3px rgba(0,0,0,.08));}
+  h1,h2,h3{font-family:'Baloo 2',cursive;margin:0;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit;}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px;}
+
+  /* nav */
+  nav{
+    position:sticky;top:0;z-index:20;
+    background:rgba(242,118,175,.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;}
+  .brand{font-family:'Baloo 2',cursive;font-weight:700;font-size:19px;letter-spacing:.2px;color:#fff;text-shadow:1px 1px 0 rgba(0,0,0,.15);}
+  .navlinks{display:flex;gap:18px;font-size:14px;}
+  .navlinks a{text-decoration:none;color:rgba(255,255,255,.9);border-bottom:1px solid transparent;padding-bottom:2px;font-weight:500;}
+  .navlinks a:hover{color:#fff;border-color:#fff;}
+  @media(max-width:560px){.navlinks{display:none;}}
+
+  /* hero */
+  header.hero{padding:64px 20px 48px;text-align:center;position:relative;overflow:hidden;}
+  .eyebrow{
+    display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:12px;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+    background:var(--accent-soft);padding:5px 14px;border-radius:20px;margin-bottom:18px;border:1.5px dashed var(--accent);
+  }
+  header.hero h1{font-size:clamp(36px,7vw,58px);font-weight:800;color:#fff;text-shadow:3px 3px 0 rgba(0,0,0,.15);}
+  header.hero .tagline{font-size:17px;color:rgba(255,255,255,.95);max-width:480px;margin:14px auto 0;font-weight:500;}
+  .stamp-row{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap;}
+  .stamp{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 22px;border-radius:999px;text-decoration:none;
+    font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;
+    border:2px dashed var(--ink);transition:transform .2s ease;
+  }
+  .stamp:hover{animation:wiggle .5s ease;}
+  .stamp.wa{background:var(--sage-soft);border-color:var(--sage);color:#31432f;}
+  .stamp.x{background:var(--card);border-color:var(--ink);}
+
+  section{padding:52px 20px;}
+  .section-head{margin-bottom:28px;text-align:center;}
+  .section-head .eyebrow{margin-bottom:10px;}
+  .section-head h2{font-size:30px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.15);}
+  .divider{
+    max-width:920px;margin:0 auto;height:18px;
+    background-image: radial-gradient(circle at 10px 0, transparent 9px, var(--line) 9.5px 10px, transparent 10.5px);
+    background-size: 20px 20px;
+    background-position: top;
+    background-repeat: repeat-x;
+    opacity:.8;
+  }
+
+  /* catalog */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px;max-width:920px;margin:0 auto;}
+  .card{
+    background:var(--card);border:2px solid var(--line);border-radius:22px;
+    padding:14px 14px 18px;position:relative;box-shadow:0 4px 0 var(--line);transition:transform .2s ease;
+  }
+  .card:hover{transform:translateY(-4px) rotate(-1deg);}
+  .card .imgwrap{
+    aspect-ratio:1/1;background:var(--sage-soft);border-radius:16px;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px;
+  }
+  .card img{width:100%;height:100%;object-fit:cover;display:block;}
+  .card .noimg{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);}
+  .card h3{font-size:16px;margin-bottom:4px;}
+  .card .price{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:14px;font-weight:500;}
+  .card .desc{font-size:13px;color:var(--ink-soft);margin-top:6px;}
+  .card .rm{position:absolute;top:8px;right:8px;background:none;border:none;color:var(--accent);cursor:pointer;font-size:13px;display:none;}
+  .admin-on .card .rm{display:block;}
+
+  .empty{
+    text-align:center;color:rgba(255,255,255,.85);font-size:14px;
+    border:1.5px dashed rgba(255,255,255,.6);border-radius:18px;padding:28px;max-width:920px;margin:0 auto;
+  }
+
+  /* pricelist sticker cluster */
+  .sticker-cluster{max-width:640px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;}
+  .sticker{
+    display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:2px;padding:16px 20px;border-radius:26px;color:var(--ink);
+    border:2.5px solid rgba(255,255,255,.8);box-shadow:0 5px 0 rgba(0,0,0,.12);
+    font-family:'Baloo 2',cursive;text-align:center;transition:transform .2s ease;cursor:default;
+    min-width:120px;
+  }
+  .sticker:hover{transform:translateY(-4px) rotate(0deg) scale(1.05);}
+  .sticker .s-name{font-size:14.5px;font-weight:700;line-height:1.15;}
+  .sticker .s-price{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;margin-top:3px;}
+  .sticker .rmrow{font-family:'Work Sans',sans-serif;font-size:10px;font-weight:400;color:var(--accent);cursor:pointer;margin-top:4px;display:none;}
+  .admin-on .sticker .rmrow{display:inline;}
+
+  /* testimoni */
+  .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;max-width:920px;margin:0 auto;}
+  .note{
+    background:var(--card);border:2px solid var(--line);border-radius:20px;
+    padding:20px;position:relative;transform:rotate(-.6deg);box-shadow:0 4px 10px rgba(0,0,0,.1);transition:transform .2s ease;
+  }
+  .note:hover{transform:rotate(0deg) scale(1.02);}
+  .note:nth-child(even){transform:rotate(.6deg);}
+  .note .tape{
+    position:absolute;top:-10px;left:50%;transform:translateX(-50%) rotate(-2deg);
+    width:56px;height:18px;background:var(--gold);opacity:.55;
+  }
+  .note p{font-size:14px;font-style:italic;margin:6px 0 10px;}
+  .note .who{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--accent);}
+  .note .rm{background:none;border:none;color:var(--ink-soft);font-size:12px;cursor:pointer;display:none;padding:0;}
+  .admin-on .note .rm{display:block;}
+
+  /* tnc */
+  .tnc-box{
+    max-width:640px;margin:0 auto;border:2.5px dashed var(--accent);border-radius:24px;
+    padding:26px 28px;background:var(--card);white-space:pre-wrap;font-size:14px;color:var(--ink);
+  }
+
+  /* order form */
+  .order-box{max-width:520px;margin:0 auto;background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 26px;box-shadow:0 6px 0 var(--line);}
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin-bottom:5px;}
+  .field input,.field select,.field textarea{
+    width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:14px;
+    background:#fffefb;font-family:'Work Sans',sans-serif;font-size:14px;color:var(--ink);
+  }
+  .field textarea{resize:vertical;min-height:70px;}
+  .btn{
+    display:inline-block;width:100%;padding:13px;border:none;border-radius:999px;
+    background:var(--accent);color:#fff;font-weight:700;font-size:14px;cursor:pointer;
+    font-family:'Work Sans',sans-serif;transition:transform .15s ease,background .15s ease;
+  }
+  .btn:hover{background:#742f36;transform:scale(1.03);}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink-soft);margin-top:8px;}
+  .btn.small{width:auto;padding:8px 14px;font-size:13px;}
+
+  footer{padding:30px 20px 50px;text-align:center;font-size:12px;color:rgba(255,255,255,.85);}
+  footer .gear{background:none;border:none;color:rgba(255,255,255,.85);cursor:pointer;font-size:12px;margin-top:10px;font-family:'IBM Plex Mono',monospace;text-decoration:underline;opacity:.75;}
+
+  /* admin overlay */
+  #adminOverlay{
+    position:fixed;inset:0;background:rgba(20,16,12,.55);z-index:50;
+    display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:40px 16px;
+  }
+  #adminOverlay.open{display:flex;}
+  .admin-panel{
+    background:#fffefb;max-width:640px;width:100%;border-radius:8px;padding:26px 28px 34px;
+  }
+  .admin-panel h2{font-size:22px;margin-bottom:4px;}
+  .admin-panel .sub{color:var(--ink-soft);font-size:13px;margin-bottom:20px;}
+  .admin-panel h4{font-family:'IBM Plex Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:26px 0 10px;border-top:1px solid var(--line);padding-top:20px;}
+  .admin-panel h4:first-of-type{border-top:none;padding-top:0;}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .close-x{float:right;background:none;border:none;font-size:18px;cursor:pointer;color:var(--ink-soft);}
+  .list-item{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;}
+  .list-item button{background:none;border:none;color:var(--accent);cursor:pointer;font-size:12px;}
+  .hint{font-size:11.5px;color:var(--ink-soft);margin-top:-8px;margin-bottom:14px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand" id="navBrand">Carmine</div>
+    <div class="navlinks">
+      <a href="file:///C:/Users/X13/Documents/contph%20pricelist.html#katalog">Katalog</a>
+      
+      <a href="file:///C:/Users/X13/Documents/contph%20pricelist.html#testimoni">Testimoni</a>
+      <a href="file:///C:/Users/X13/Documents/contph%20pricelist.html#tnc">TnC</a>
+      <a href="file:///C:/Users/X13/Documents/contph%20pricelist.html#order">Order</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <span class="deco" style="top:12%;left:6%;animation-delay:0s;">✿</span>
+  <span class="deco" style="top:65%;left:10%;animation-delay:.8s;font-size:20px;">⋆</span>
+  <span class="deco" style="top:20%;right:8%;animation-delay:1.4s;">✿</span>
+  <span class="deco" style="top:70%;right:12%;animation-delay:.4s;font-size:22px;">✧</span>
+  <span class="deco" style="top:45%;left:2%;animation-delay:2s;font-size:18px;">♡</span>
+  <span class="deco" style="top:8%;right:22%;animation-delay:1s;font-size:18px;">☆</span>
+  <div class="wrap">
+    <span class="eyebrow">✧ Order thru DM / WA ✧</span>
+    <h1 id="heroName">Carmine</h1>
+    <p class="tagline" id="heroTagline">Graphic Design &amp; Illustration ✦ Order thru DM / WA</p>
+    <div class="stamp-row">
+      <a class="stamp wa" id="waBtn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a class="stamp x" id="xBtn" href="https://x.com/username" target="_blank" rel="noopener">X (Twitter)</a>
+    </div>
+  </div>
+</header>
+
+<div class="divider"></div>
+
+<section id="katalog">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">🎨 Katalog 🎨</span>
+      <h2>Produk &amp; Desain</h2>
+    </div>
+    <div id="catalogBox" style="max-width:420px;margin:0 auto;">
+    <div class="note" style="text-align:center;transform:rotate(-.4deg);">
+      <div class="tape"></div>
+      <p style="font-style:normal;">Lihat semua katalog &amp; pricelist lengkap di Padlet ✦</p>
+      <a class="stamp x" style="margin-top:6px;" href="https://padlet.com/clowys/carmine-catalogue-scs6m097znvqzya9" target="_blank" rel="noopener">🗂️ Buka Katalog di Padlet</a>
+    </div>
+  </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+
+
+
+<section id="testimoni">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">🌸 Testimoni 🌸</span>
+      <h2>Kata Mereka</h2>
+    </div>
+    <div id="testiBox" style="max-width:420px;margin:0 auto;"><div class="empty">Link testimoni Google Drive belum ditambahkan. Tambahkan lewat menu Kelola Konten.</div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="tnc">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">📎 Terms &amp; Conditions 📎</span>
+      <h2>Baca Dulu Sebelum Order</h2>
+    </div>
+    <div class="tnc-box" id="tncBox">• Tulis syarat &amp; ketentuan toko kamu di sini lewat menu Kelola Konten.
+• Contoh: estimasi kerja, revisi, metode pembayaran, dll.</div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="order">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">🎧 Form 🎧</span>
+      <h2>Order Sekarang</h2>
+    </div>
+    <div class="order-box">
+      <div class="field"><label>Nama / Username</label><input id="fNama" type="text" placeholder="Nama kamu"></div>
+      <div class="field"><label>Kontak (WA / username)</label><input id="fKontak" type="text" placeholder="08xxxxxxxxxx atau @username"></div>
+      <div class="field"><label>Nama / Kode Item (cek di Padlet katalog)</label><input id="fItem" type="text" placeholder="Contoh: Katalog 15.000 - Jolly"></div>
+      <div class="field"><label>Catatan Tambahan</label><textarea id="fCatatan" placeholder="Warna, ukuran, request khusus, dll (opsional)"></textarea></div>
+      <button class="btn" id="submitOrder">Kirim Order via WhatsApp</button>
+      <p class="hint" style="text-align:center;margin-top:10px;">Kamu akan diarahkan ke WhatsApp dengan pesan yang sudah terisi otomatis.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div id="footerBrand">Carmine</div>
+  <button class="gear" id="openAdmin">⚙ Kelola Konten</button>
+</footer>
+
+<!-- ADMIN OVERLAY -->
+<div id="adminOverlay">
+  <div class="admin-panel">
+    <button class="close-x" id="closeAdmin">✕</button>
+    <h2>Kelola Konten</h2>
+    <p class="sub">Perubahan langsung tersimpan dan tampil ke semua pengunjung web ini.</p>
+
+    <h4>Info Toko</h4>
+    <div class="field"><label>Nama Toko</label><input id="aName" type="text"></div>
+    <div class="field"><label>Tagline / Bio Singkat</label><input id="aTagline" type="text"></div>
+    <div class="row2">
+      <div class="field"><label>Nomor WA (format 62...)</label><input id="aWa" type="text" placeholder="6281234567890"></div>
+      <div class="field"><label>Link X</label><input id="aX" type="text" placeholder="https://x.com/username"></div>
+    </div>
+    <button class="btn small" id="saveInfo">Simpan Info Toko</button>
+
+    <h4>Katalog (Padlet)</h4>
+    <div class="field"><label>Link Padlet Katalog</label><input id="aCatalogLink" type="text" placeholder="https://padlet.com/..."></div>
+    <button class="btn small" id="saveCatalog">Simpan Link Katalog</button>
+
+    <h4>Tambah Baris Harga</h4>
+    <div class="row2">
+      <div class="field"><label>Nama Layanan</label><input id="pName" type="text"></div>
+      <div class="field"><label>Harga</label><input id="pPrice" type="text" placeholder="5.000"></div>
+    </div>
+    <button class="btn small" id="addPrice">+ Tambah Baris</button>
+    <div id="priceList" style="margin-top:12px;"></div>
+
+    <h4>Testimoni (Google Drive)</h4>
+    <div class="field"><label>Link Folder Google Drive Testimoni</label><input id="aTestiLink" type="text" placeholder="https://drive.google.com/drive/folders/..."></div>
+    <div class="hint">Pastikan akses folder di-set "Siapa saja yang punya link" biar pengunjung bisa buka.</div>
+    <button class="btn small" id="saveTesti">Simpan Link Testimoni</button>
+
+    <h4>Terms &amp; Conditions</h4>
+    <div class="field"><textarea id="aTnc" style="min-height:140px;"></textarea></div>
+    <button class="btn small" id="saveTnc">Simpan TnC</button>
+  </div>
+</div>
+
+<script>
+const ADMIN_PIN = "2468"; // ganti sesuka hati langsung di kode ini
+let isAdmin = false;
+
+const defaultData = {
+  info: {
+    name: "Carmine",
+    tagline: "Graphic Design & Illustration ✦ Order thru DM / WA",
+    wa: "6281234567890",
+    x: "https://x.com/username"
+  },
+  catalogLink: "https://padlet.com/clowys/carmine-catalogue-scs6m097znvqzya9",
+  pricelist: [],
+  testimoniLink: "",
+  tnc: "• Tulis syarat & ketentuan toko kamu di sini lewat menu Kelola Konten.\n• Contoh: estimasi kerja, revisi, metode pembayaran, dll."
+};
+
+let state = JSON.parse(JSON.stringify(defaultData));
+
+async function loadAll(){
+  const keys = ["info","catalogLink","pricelist","testimoniLink","tnc"];
+  for(const k of keys){
+    try{
+      const r = await window.storage.get(k, true);
+      if(r && r.value !== undefined){
+        state[k] = JSON.parse(r.value);
+      }
+    }catch(e){ /* key not set yet, keep default */ }
+  }
+  renderAll();
+}
+
+async function save(key, value){
+  try{
+    await window.storage.set(key, JSON.stringify(value), true);
+  }catch(e){
+    console.error("gagal simpan", key, e);
+    alert("Gagal menyimpan data, coba lagi.");
+  }
+}
+
+function renderAll(){
+  document.getElementById("navBrand").textContent = state.info.name;
+  document.getElementById("footerBrand").textContent = state.info.name;
+  document.getElementById("heroName").textContent = state.info.name;
+  document.getElementById("heroTagline").textContent = state.info.tagline;
+  document.getElementById("waBtn").href = "https://wa.me/" + (state.info.wa||"").replace(/\D/g,"");
+  document.getElementById("xBtn").href = state.info.x || "#";
+
+  renderCatalog();
+  renderPricelist();
+  renderTestimoni();
+  document.getElementById("tncBox").textContent = state.tnc;
+  renderAdminLists();
+
+  document.getElementById("aName").value = state.info.name;
+  document.getElementById("aTagline").value = state.info.tagline;
+  document.getElementById("aWa").value = state.info.wa;
+  document.getElementById("aX").value = state.info.x;
+  document.getElementById("aTnc").value = state.tnc;
+  document.getElementById("aTestiLink").value = state.testimoniLink || "";
+  document.getElementById("aCatalogLink").value = state.catalogLink || "";
+}
+
+function renderCatalog(){
+  const box = document.getElementById("catalogBox");
+  if(!state.catalogLink){
+    box.innerHTML = '<div class="empty">Link katalog Padlet belum ditambahkan. Tambahkan lewat menu Kelola Konten.</div>';
+    return;
+  }
+  box.innerHTML = `
+    <div class="note" style="text-align:center;transform:rotate(-.4deg);">
+      <div class="tape"></div>
+      <p style="font-style:normal;">Lihat semua katalog & pricelist lengkap di Padlet ✦</p>
+      <a class="stamp x" style="margin-top:6px;" href="${escAttr(state.catalogLink)}" target="_blank" rel="noopener">🗂️ Buka Katalog di Padlet</a>
+    </div>
+  `;
+}
+
+function renderPricelist(){
+  const tbl = document.getElementById("priceTable");
+  if(state.pricelist.length === 0){
+    tbl.innerHTML = '<div class="empty">Belum ada daftar harga.</div>';
+    return;
+  }
+  const colors = ['var(--s1)','var(--s2)','var(--s3)','var(--s4)','var(--s5)','var(--s6)'];
+  const rot = [-4,3,-2,5,-3,2,4,-5];
+  tbl.innerHTML = state.pricelist.map((p,i) => `
+    <div class="sticker" style="background:${colors[i % colors.length]};transform:rotate(${rot[i % rot.length]}deg);">
+      <span class="s-name">${esc(p.name)}</span>
+      <span class="s-price">Rp ${esc(p.price)}</span>
+      <span class="rmrow" onclick="removeItem('pricelist','${p.id}')">hapus</span>
+    </div>
+  `).join("");
+}
+
+function renderTestimoni(){
+  const box = document.getElementById("testiBox");
+  if(!state.testimoniLink){
+    box.innerHTML = '<div class="empty">Link testimoni Google Drive belum ditambahkan. Tambahkan lewat menu Kelola Konten.</div>';
+    return;
+  }
+  box.innerHTML = `
+    <div class="note" style="text-align:center;transform:rotate(-.4deg);">
+      <div class="tape"></div>
+      <p style="font-style:normal;">Semua bukti chat & testimoni customer tersimpan rapi di Google Drive kita ✦</p>
+      <a class="stamp x" style="margin-top:6px;" href="${escAttr(state.testimoniLink)}" target="_blank" rel="noopener">📁 Buka Folder Testimoni</a>
+    </div>
+  `;
+}
+
+function renderAdminLists(){
+  document.getElementById("priceList").innerHTML = state.pricelist.map(i =>
+    `<div class="list-item"><span>${esc(i.name)} — Rp ${esc(i.price)}</span><button onclick="removeItem('pricelist','${i.id}')">hapus</button></div>`
+  ).join("");
+}
+
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function escAttr(s){ return esc(s); }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+
+async function removeItem(type, id){
+  if(!isAdmin) return;
+  state[type] = state[type].filter(i => i.id !== id);
+  await save(type, state[type]);
+  renderAll();
+}
+window.removeItem = removeItem;
+
+// admin overlay toggle
+document.getElementById("openAdmin").onclick = () => {
+  if(!isAdmin){
+    const pin = prompt("Masukkan PIN admin:");
+    if(pin !== ADMIN_PIN){ if(pin!==null) alert("PIN salah."); return; }
+    isAdmin = true;
+    document.body.classList.add("admin-on");
+  }
+  document.getElementById("adminOverlay").classList.add("open");
+};
+document.getElementById("closeAdmin").onclick = () => document.getElementById("adminOverlay").classList.remove("open");
+
+document.getElementById("saveInfo").onclick = async () => {
+  state.info = {
+    name: document.getElementById("aName").value.trim() || "Toko Kamu",
+    tagline: document.getElementById("aTagline").value.trim(),
+    wa: document.getElementById("aWa").value.trim(),
+    x: document.getElementById("aX").value.trim()
+  };
+  await save("info", state.info);
+  renderAll();
+};
+
+document.getElementById("saveCatalog").onclick = async () => {
+  state.catalogLink = document.getElementById("aCatalogLink").value.trim();
+  await save("catalogLink", state.catalogLink);
+  renderAll();
+};
+
+document.getElementById("addPrice").onclick = async () => {
+  const name = document.getElementById("pName").value.trim();
+  const price = document.getElementById("pPrice").value.trim();
+  if(!name || !price){ alert("Isi nama layanan dan harga."); return; }
+  state.pricelist.push({ id: uid(), name, price });
+  await save("pricelist", state.pricelist);
+  ["pName","pPrice"].forEach(id => document.getElementById(id).value = "");
+  renderAll();
+};
+
+document.getElementById("saveTesti").onclick = async () => {
+  state.testimoniLink = document.getElementById("aTestiLink").value.trim();
+  await save("testimoniLink", state.testimoniLink);
+  renderAll();
+};
+
+document.getElementById("saveTnc").onclick = async () => {
+  state.tnc = document.getElementById("aTnc").value;
+  await save("tnc", state.tnc);
+  renderAll();
+};
+
+document.getElementById("submitOrder").onclick = () => {
+  const nama = document.getElementById("fNama").value.trim();
+  const kontak = document.getElementById("fKontak").value.trim();
+  const item = document.getElementById("fItem").value;
+  const catatan = document.getElementById("fCatatan").value.trim();
+  if(!nama || !kontak){ alert("Isi nama dan kontak dulu ya."); return; }
+  const msg = `Halo ${state.info.name}, aku mau order:\n\nNama: ${nama}\nKontak: ${kontak}\nItem: ${item || "-"}\nCatatan: ${catatan || "-"}`;
+  const wa = (state.info.wa||"").replace(/\D/g,"");
+  window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, "_blank");
+};
+
+loadAll();
+</script>
+
+
+</body></html>
